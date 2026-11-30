@@ -1,8 +1,8 @@
-baseurl:        "/lexgera"
+baseurl:        ""
 destination:    "docs/"
-fqdn:           "tacunit.github.io"
+fqdn:           "www.lexgera.it"
 highlighter:     none
-url:            "https://tacunit.github.io"
+url:            "https://www.lexgera.it"
 
 sass:
     style: compressed

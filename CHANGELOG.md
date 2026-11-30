@@ -1,4 +1,5 @@
-## 0.5.4 (November 30, 2026)
+## 0.6.0 (November 30, 2026)
+  - chore: rigenerati i file per sito di esercizio
   - Card del form: testi a sinistra e icona a destra in alto
 
 ## 0.5.3 (November 27, 2026)

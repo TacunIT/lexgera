@@ -1,3 +1,7 @@
+## 0.6.0 (November 30, 2026)
+  - chore: rigenerati i file per sito di esercizio
+  - Card del form: testi a sinistra e icona a destra in alto
+
 ## 0.5.3 (November 27, 2026)
   - Applicate le risposte della grafica del 27/11/2026, desktop e mobile:
     il tag grafica-2026-11-27 le contiene alla lettera, le correzioni e le

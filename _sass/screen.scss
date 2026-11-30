@@ -920,7 +920,8 @@ a#menu-5::before {
         flex: 1 1 0;
         min-width: 0;
         display: flex;
-        flex-direction: column;
+        flex-direction: row;
+        align-items: flex-start;
         gap: $cosa-gap;
         padding: 20px;          // confermato dal pannello
         border: 1px solid $campi-border;
@@ -943,6 +944,8 @@ a#menu-5::before {
         }
 
         > div {
+            flex: 1 1 auto;
+            min-width: 0;
             display: flex;
             flex-direction: column;
             gap: 4px;
@@ -965,14 +968,7 @@ a#menu-5::before {
             width: $cosa-icona;
             height: $cosa-icona;
             object-fit: contain;
-            align-self: flex-end;
-            order: -1;           // icona in alto a destra, sopra al testo
-        }
-
-        // Card senza icona ("Altro"): il testo parte alla stessa altezza
-        // delle altre, recuperando lo spazio di icona + gap
-        &:not(:has(> img)) > div {
-            margin-top: $cosa-icona + $cosa-gap;
+            flex-shrink: 0;
         }
     }
 
